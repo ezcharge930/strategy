@@ -1,0 +1,19 @@
+# 数据库配置
+database:
+  path: 'data/trading_data.db'
+
+# 交易品种配置
+symbol: 'BTC-USD-SWAP'
+
+# 交易模式
+api:
+  flag: '1'
+
+# 数据采集配置
+data_collection:
+  interval: 5         # 采集间隔(秒)
+  max_collection: 30  # 最大采集次数
+
+# WebSocket 端点
+websocket:
+  candle_url: 'wss://wspap.okx.com:8443/ws/v5/business'
